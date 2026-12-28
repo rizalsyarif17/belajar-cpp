@@ -4,7 +4,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
 W, H = 1080, 1920
-FONTS = '/tmp/claude-0/-home-user-belajar-cpp/d18ffba8-f99d-5d8b-bae5-b4e8fcb70ea2/scratchpad/assets/fonts/'
+FONTS = __import__('os').environ.get('ICORE_FONTS', '/tmp/claude-0/s/527738919735/scratchpad/assets/fonts/')
 CAP_FONT = FONTS + 'Montserrat-ExtraBold.ttf'
 STICK_FONT = FONTS + 'Montserrat-BlackItalic.ttf'
 TITLE_FONT = FONTS + 'Anton.ttf'

@@ -85,7 +85,7 @@ def main():
             gfx.draw_sticker(canvas, t - e['t0'], e['t1'] - e['t0'], e['emoji'], e['text'], e['cx'], e['cy'], e.get('rot', -8))
         card = active(t, 'card')
         for e in card:
-            gfx.draw_title_card(canvas, t - e['t0'], e['t1'] - e['t0'])
+            gfx.draw_title_card(canvas, t - e['t0'], e['t1'] - e['t0'], *plan.get('card_text', ['ICORE', 'SERVIS PODCAST']))
         for e in active(t, 'flash'):
             k = 1 - ease_out_cubic((t - e['t0']) / (e['t1'] - e['t0']))
             canvas.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(235 * k))))
