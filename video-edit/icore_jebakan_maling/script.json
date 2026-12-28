@@ -1,0 +1,913 @@
+[
+ {
+  "id": "hook",
+  "say": "HP kamu dicuri, terus sama malingnya dicas?",
+  "dur": 2.925714,
+  "words": [
+   {
+    "w": "HP",
+    "s": 0.0,
+    "e": 0.38
+   },
+   {
+    "w": "kamu",
+    "s": 0.38,
+    "e": 0.62
+   },
+   {
+    "w": "dicuri,",
+    "s": 0.62,
+    "e": 1.08
+   },
+   {
+    "w": "terus",
+    "s": 1.34,
+    "e": 1.48
+   },
+   {
+    "w": "sama",
+    "s": 1.48,
+    "e": 1.82
+   },
+   {
+    "w": "malingnya",
+    "s": 1.82,
+    "e": 2.26
+   },
+   {
+    "w": "dicas?",
+    "s": 2.26,
+    "e": 2.72
+   }
+  ]
+ },
+ {
+  "id": "payoff",
+  "say": "Saat itu juga, iPhone kamu diam-diam memotret muka malingnya, lalu kirim foto dan lokasinya ke email kamu.",
+  "dur": 6.861497,
+  "words": [
+   {
+    "w": "Saat",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": "itu",
+    "s": 0.44,
+    "e": 0.64
+   },
+   {
+    "w": "juga,",
+    "s": 0.64,
+    "e": 0.96
+   },
+   {
+    "w": "iPhone",
+    "s": 0.96,
+    "e": 1.46
+   },
+   {
+    "w": "kamu",
+    "s": 1.46,
+    "e": 1.84
+   },
+   {
+    "w": "diam-diam",
+    "s": 1.84,
+    "e": 2.14
+   },
+   {
+    "w": "memotret",
+    "s": 2.14,
+    "e": 2.44
+   },
+   {
+    "w": "muka",
+    "s": 2.98,
+    "e": 3.26
+   },
+   {
+    "w": "malingnya,",
+    "s": 3.26,
+    "e": 3.86
+   },
+   {
+    "w": "lalu",
+    "s": 4.04,
+    "e": 4.34
+   },
+   {
+    "w": "kirim",
+    "s": 4.34,
+    "e": 4.66
+   },
+   {
+    "w": "foto",
+    "s": 4.66,
+    "e": 4.94
+   },
+   {
+    "w": "dan",
+    "s": 4.94,
+    "e": 5.22
+   },
+   {
+    "w": "lokasinya",
+    "s": 5.22,
+    "e": 5.78
+   },
+   {
+    "w": "ke",
+    "s": 5.78,
+    "e": 5.98
+   },
+   {
+    "w": "email",
+    "s": 5.98,
+    "e": 6.24
+   },
+   {
+    "w": "kamu.",
+    "s": 6.24,
+    "e": 6.62
+   }
+  ]
+ },
+ {
+  "id": "app",
+  "say": "Caranya cukup pakai aplikasi bawaan iPhone, yaitu Pintasan, atau Shortcuts.",
+  "dur": 5.05034,
+  "words": [
+   {
+    "w": "Caranya",
+    "s": 0.0,
+    "e": 0.46
+   },
+   {
+    "w": "cukup",
+    "s": 0.46,
+    "e": 0.86
+   },
+   {
+    "w": "pakai",
+    "s": 0.86,
+    "e": 1.1
+   },
+   {
+    "w": "aplikasi",
+    "s": 1.1,
+    "e": 1.78
+   },
+   {
+    "w": "bawaan",
+    "s": 1.78,
+    "e": 2.3
+   },
+   {
+    "w": "iPhone,",
+    "s": 2.3,
+    "e": 2.58
+   },
+   {
+    "w": "yaitu",
+    "s": 2.9,
+    "e": 3.3
+   },
+   {
+    "w": "Pintasan,",
+    "s": 3.3,
+    "e": 3.8
+   },
+   {
+    "w": "atau",
+    "s": 3.96,
+    "e": 4.14
+   },
+   {
+    "w": "Shortcuts.",
+    "s": 4.14,
+    "e": 4.72
+   }
+  ]
+ },
+ {
+  "id": "auto",
+  "say": "Buka tab Otomatisasi, buat otomatisasi baru, pilih Pengisi Daya, lalu Tersambung.",
+  "dur": 5.561179,
+  "words": [
+   {
+    "w": "Buka",
+    "s": 0.0,
+    "e": 0.36
+   },
+   {
+    "w": "tab",
+    "s": 0.36,
+    "e": 0.62
+   },
+   {
+    "w": "Otomatisasi,",
+    "s": 0.62,
+    "e": 1.44
+   },
+   {
+    "w": "buat",
+    "s": 1.58,
+    "e": 1.74
+   },
+   {
+    "w": "otomatisasi",
+    "s": 1.74,
+    "e": 2.62
+   },
+   {
+    "w": "baru,",
+    "s": 2.62,
+    "e": 2.96
+   },
+   {
+    "w": "pilih",
+    "s": 3.16,
+    "e": 3.48
+   },
+   {
+    "w": "Pengisi",
+    "s": 3.48,
+    "e": 3.8
+   },
+   {
+    "w": "Daya,",
+    "s": 3.8,
+    "e": 4.26
+   },
+   {
+    "w": "lalu",
+    "s": 4.52,
+    "e": 4.74
+   },
+   {
+    "w": "Tersambung.",
+    "s": 4.74,
+    "e": 5.38
+   }
+  ]
+ },
+ {
+  "id": "silent",
+  "say": "Pilih Jalankan Segera, dan matikan Beri Tahu Saat Dijalankan, supaya malingnya nggak sadar.",
+  "dur": 5.31737,
+  "words": [
+   {
+    "w": "Pilih",
+    "s": 0.0,
+    "e": 0.36
+   },
+   {
+    "w": "Jalankan",
+    "s": 0.36,
+    "e": 0.78
+   },
+   {
+    "w": "Segera,",
+    "s": 0.78,
+    "e": 1.4
+   },
+   {
+    "w": "dan",
+    "s": 1.54,
+    "e": 1.56
+   },
+   {
+    "w": "matikan",
+    "s": 1.56,
+    "e": 2.0
+   },
+   {
+    "w": "Beri",
+    "s": 2.0,
+    "e": 2.32
+   },
+   {
+    "w": "Tahu",
+    "s": 2.32,
+    "e": 2.52
+   },
+   {
+    "w": "Saat",
+    "s": 2.52,
+    "e": 2.94
+   },
+   {
+    "w": "Dijalankan,",
+    "s": 2.94,
+    "e": 3.56
+   },
+   {
+    "w": "supaya",
+    "s": 3.64,
+    "e": 4.04
+   },
+   {
+    "w": "malingnya",
+    "s": 4.04,
+    "e": 4.58
+   },
+   {
+    "w": "nggak",
+    "s": 4.58,
+    "e": 4.72
+   },
+   {
+    "w": "sadar.",
+    "s": 4.72,
+    "e": 5.2
+   }
+  ]
+ },
+ {
+  "id": "s1",
+  "say": "Satu. Tambahkan aksi Mode Pesawat Mati, dan Data Seluler Nyala, biar HP tetap online.",
+  "dur": 6.303265,
+  "words": [
+   {
+    "w": "Satu.",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "Tambahkan",
+    "s": 0.9,
+    "e": 1.44
+   },
+   {
+    "w": "aksi",
+    "s": 1.44,
+    "e": 1.72
+   },
+   {
+    "w": "Mode",
+    "s": 1.72,
+    "e": 1.96
+   },
+   {
+    "w": "Pesawat",
+    "s": 1.96,
+    "e": 2.44
+   },
+   {
+    "w": "Mati,",
+    "s": 2.44,
+    "e": 3.0
+   },
+   {
+    "w": "dan",
+    "s": 3.06,
+    "e": 3.3
+   },
+   {
+    "w": "Data",
+    "s": 3.3,
+    "e": 3.52
+   },
+   {
+    "w": "Seluler",
+    "s": 3.52,
+    "e": 4.0
+   },
+   {
+    "w": "Nyala,",
+    "s": 4.0,
+    "e": 4.4
+   },
+   {
+    "w": "biar",
+    "s": 4.66,
+    "e": 4.96
+   },
+   {
+    "w": "HP",
+    "s": 4.96,
+    "e": 5.22
+   },
+   {
+    "w": "tetap",
+    "s": 5.22,
+    "e": 5.66
+   },
+   {
+    "w": "online.",
+    "s": 5.66,
+    "e": 5.88
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "say": "Dua. Tambahkan Dapatkan Lokasi Saat Ini.",
+  "dur": 3.180181,
+  "words": [
+   {
+    "w": "Dua.",
+    "s": 0.0,
+    "e": 0.42
+   },
+   {
+    "w": "Tambahkan",
+    "s": 0.68,
+    "e": 1.36
+   },
+   {
+    "w": "Dapatkan",
+    "s": 1.36,
+    "e": 1.88
+   },
+   {
+    "w": "Lokasi",
+    "s": 1.88,
+    "e": 2.34
+   },
+   {
+    "w": "Saat",
+    "s": 2.34,
+    "e": 2.72
+   },
+   {
+    "w": "Ini.",
+    "s": 2.72,
+    "e": 2.9
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "say": "Tiga. Ambil Foto, pakai kamera depan, dan matikan Tampilkan Pratinjau Kamera.",
+  "dur": 5.455737,
+  "words": [
+   {
+    "w": "Tiga.",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "w": "Ambil",
+    "s": 0.84,
+    "e": 1.08
+   },
+   {
+    "w": "Foto,",
+    "s": 1.08,
+    "e": 1.4
+   },
+   {
+    "w": "pakai",
+    "s": 1.64,
+    "e": 1.82
+   },
+   {
+    "w": "kamera",
+    "s": 1.82,
+    "e": 2.28
+   },
+   {
+    "w": "depan,",
+    "s": 2.28,
+    "e": 2.82
+   },
+   {
+    "w": "dan",
+    "s": 2.96,
+    "e": 3.0
+   },
+   {
+    "w": "matikan",
+    "s": 3.0,
+    "e": 3.46
+   },
+   {
+    "w": "Tampilkan",
+    "s": 3.46,
+    "e": 4.1
+   },
+   {
+    "w": "Pratinjau",
+    "s": 4.1,
+    "e": 4.8
+   },
+   {
+    "w": "Kamera.",
+    "s": 4.8,
+    "e": 5.1
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "say": "Empat. Kirim Email ke alamat kamu sendiri, isi foto dan lokasi, lalu matikan Tampilkan Lembar Tulis.",
+  "dur": 6.744444,
+  "words": [
+   {
+    "w": "Empat.",
+    "s": 0.0,
+    "e": 0.46
+   },
+   {
+    "w": "Kirim",
+    "s": 0.72,
+    "e": 1.12
+   },
+   {
+    "w": "Email",
+    "s": 1.12,
+    "e": 1.38
+   },
+   {
+    "w": "ke",
+    "s": 1.38,
+    "e": 1.62
+   },
+   {
+    "w": "alamat",
+    "s": 1.62,
+    "e": 2.06
+   },
+   {
+    "w": "kamu",
+    "s": 2.06,
+    "e": 2.38
+   },
+   {
+    "w": "sendiri,",
+    "s": 2.38,
+    "e": 2.74
+   },
+   {
+    "w": "isi",
+    "s": 3.04,
+    "e": 3.22
+   },
+   {
+    "w": "foto",
+    "s": 3.22,
+    "e": 3.46
+   },
+   {
+    "w": "dan",
+    "s": 3.46,
+    "e": 3.76
+   },
+   {
+    "w": "lokasi,",
+    "s": 3.76,
+    "e": 4.3
+   },
+   {
+    "w": "lalu",
+    "s": 4.48,
+    "e": 4.68
+   },
+   {
+    "w": "matikan",
+    "s": 4.68,
+    "e": 5.14
+   },
+   {
+    "w": "Tampilkan",
+    "s": 5.14,
+    "e": 5.7
+   },
+   {
+    "w": "Lembar",
+    "s": 5.7,
+    "e": 6.08
+   },
+   {
+    "w": "Tulis.",
+    "s": 6.08,
+    "e": 6.52
+   }
+  ]
+ },
+ {
+  "id": "result",
+  "say": "Hasilnya, begitu malingnya ngecas, foto muka dan titik lokasinya langsung masuk ke email kamu.",
+  "dur": 5.596009,
+  "words": [
+   {
+    "w": "Hasilnya,",
+    "s": 0.0,
+    "e": 0.64
+   },
+   {
+    "w": "begitu",
+    "s": 0.9,
+    "e": 1.1
+   },
+   {
+    "w": "malingnya",
+    "s": 1.1,
+    "e": 1.62
+   },
+   {
+    "w": "ngecas,",
+    "s": 1.62,
+    "e": 1.96
+   },
+   {
+    "w": "foto",
+    "s": 2.1,
+    "e": 2.32
+   },
+   {
+    "w": "muka",
+    "s": 2.32,
+    "e": 2.72
+   },
+   {
+    "w": "dan",
+    "s": 2.72,
+    "e": 2.92
+   },
+   {
+    "w": "titik",
+    "s": 2.92,
+    "e": 3.26
+   },
+   {
+    "w": "lokasinya",
+    "s": 3.26,
+    "e": 3.76
+   },
+   {
+    "w": "langsung",
+    "s": 3.76,
+    "e": 4.16
+   },
+   {
+    "w": "masuk",
+    "s": 4.16,
+    "e": 4.44
+   },
+   {
+    "w": "ke",
+    "s": 4.44,
+    "e": 4.72
+   },
+   {
+    "w": "email",
+    "s": 4.72,
+    "e": 4.98
+   },
+   {
+    "w": "kamu.",
+    "s": 4.98,
+    "e": 5.34
+   }
+  ]
+ },
+ {
+  "id": "warn",
+  "say": "Tapi ingat, HP harus sudah pernah dibuka sekali sejak dinyalakan. Jalankan sekali dulu untuk kasih izin kamera dan lokasi.",
+  "dur": 7.963492,
+  "words": [
+   {
+    "w": "Tapi",
+    "s": 0.0,
+    "e": 0.3
+   },
+   {
+    "w": "ingat,",
+    "s": 0.3,
+    "e": 0.72
+   },
+   {
+    "w": "HP",
+    "s": 0.82,
+    "e": 1.04
+   },
+   {
+    "w": "harus",
+    "s": 1.04,
+    "e": 1.4
+   },
+   {
+    "w": "sudah",
+    "s": 1.4,
+    "e": 1.64
+   },
+   {
+    "w": "pernah",
+    "s": 1.64,
+    "e": 1.92
+   },
+   {
+    "w": "dibuka",
+    "s": 1.92,
+    "e": 2.36
+   },
+   {
+    "w": "sekali",
+    "s": 2.36,
+    "e": 2.74
+   },
+   {
+    "w": "sejak",
+    "s": 2.74,
+    "e": 3.16
+   },
+   {
+    "w": "dinyalakan.",
+    "s": 3.16,
+    "e": 3.78
+   },
+   {
+    "w": "Jalankan",
+    "s": 4.2,
+    "e": 4.74
+   },
+   {
+    "w": "sekali",
+    "s": 4.74,
+    "e": 5.02
+   },
+   {
+    "w": "dulu",
+    "s": 5.02,
+    "e": 5.4
+   },
+   {
+    "w": "untuk",
+    "s": 5.4,
+    "e": 5.7
+   },
+   {
+    "w": "kasih",
+    "s": 5.7,
+    "e": 6.04
+   },
+   {
+    "w": "izin",
+    "s": 6.04,
+    "e": 6.5
+   },
+   {
+    "w": "kamera",
+    "s": 6.5,
+    "e": 6.84
+   },
+   {
+    "w": "dan",
+    "s": 6.84,
+    "e": 7.22
+   },
+   {
+    "w": "lokasi.",
+    "s": 7.22,
+    "e": 7.78
+   }
+  ]
+ },
+ {
+  "id": "findmy",
+  "say": "Dan Lacak, atau Find My, tetap wajib aktif ya.",
+  "dur": 3.018594,
+  "words": [
+   {
+    "w": "Dan",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": "Lacak,",
+    "s": 0.24,
+    "e": 0.66
+   },
+   {
+    "w": "atau",
+    "s": 0.84,
+    "e": 1.1
+   },
+   {
+    "w": "Find",
+    "s": 1.1,
+    "e": 1.38
+   },
+   {
+    "w": "My,",
+    "s": 1.38,
+    "e": 1.56
+   },
+   {
+    "w": "tetap",
+    "s": 1.56,
+    "e": 1.884
+   },
+   {
+    "w": "wajib",
+    "s": 1.92,
+    "e": 2.3
+   },
+   {
+    "w": "aktif",
+    "s": 2.3,
+    "e": 2.7
+   },
+   {
+    "w": "ya.",
+    "s": 2.7,
+    "e": 2.82
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "say": "Simpan video ini, kirim ke teman yang pakai iPhone, dan follow ICORE Servis buat tips HP lainnya!",
+  "dur": 6.431927,
+  "words": [
+   {
+    "w": "Simpan",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": "video",
+    "s": 0.48,
+    "e": 0.82
+   },
+   {
+    "w": "ini,",
+    "s": 0.82,
+    "e": 1.16
+   },
+   {
+    "w": "kirim",
+    "s": 1.42,
+    "e": 1.78
+   },
+   {
+    "w": "ke",
+    "s": 1.78,
+    "e": 1.92
+   },
+   {
+    "w": "teman",
+    "s": 1.92,
+    "e": 2.24
+   },
+   {
+    "w": "yang",
+    "s": 2.24,
+    "e": 2.4
+   },
+   {
+    "w": "pakai",
+    "s": 2.4,
+    "e": 2.7
+   },
+   {
+    "w": "iPhone,",
+    "s": 2.7,
+    "e": 3.14
+   },
+   {
+    "w": "dan",
+    "s": 3.46,
+    "e": 3.78
+   },
+   {
+    "w": "follow",
+    "s": 3.78,
+    "e": 4.04
+   },
+   {
+    "w": "ICORE",
+    "s": 4.04,
+    "e": 4.48
+   },
+   {
+    "w": "Servis",
+    "s": 4.48,
+    "e": 4.92
+   },
+   {
+    "w": "buat",
+    "s": 4.92,
+    "e": 5.1
+   },
+   {
+    "w": "tips",
+    "s": 5.1,
+    "e": 5.46
+   },
+   {
+    "w": "HP",
+    "s": 5.46,
+    "e": 5.72
+   },
+   {
+    "w": "lainnya!",
+    "s": 5.72,
+    "e": 6.26
+   }
+  ]
+ }
+]
