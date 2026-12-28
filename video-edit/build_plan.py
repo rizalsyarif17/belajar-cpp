@@ -133,7 +133,7 @@ for e in effects:
         if e['type'] == 'zoom' and e.get('scale', 1) < 1.25: n = 'click'
         sfx.append({'name': n, 't': round(max(0, e['t0'] + off), 3)})
     if e['type'] == 'card': sfx.append({'name': 'whoosh', 't': round(e['t1'] - 0.18, 3)})
-plan = {'total': total, 'vf_pre': spec.get('vf_pre'), 'grade': spec.get('grade', True), 'progress': spec.get('progress'),
+plan = {'total': total, 'vf_pre': spec.get('vf_pre'), 'grade': spec.get('grade', True), 'grade_vf': spec.get('grade_vf'), 'progress': spec.get('progress'),
         'raw_audio_gain': spec.get('raw_audio_gain', 0), 'music_rel': spec.get('music_rel', -14.0), 'card_text': spec.get('card_text', ['ICORE', 'SERVIS PODCAST']), 'segments': [{k: v for k, v in s.items() if k != 'out0'} for s in segments],
         'seg_out0': [s['out0'] for s in segments], 'effects': effects, 'sfx': sorted(sfx, key=lambda x: x['t'])}
 json.dump(plan, open(outdir + '/plan.json', 'w'), indent=1, ensure_ascii=False)

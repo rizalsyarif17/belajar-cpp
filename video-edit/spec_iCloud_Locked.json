@@ -355,5 +355,6 @@
    "cx": 420,
    "cy": 1100
   }
- ]
+ ],
+ "grade_vf": "hqdn3d=1.5:1.5:3:3,eq=contrast=1.07:saturation=1.0:gamma=0.97:brightness=-0.01,vibrance=intensity=0.35,colorbalance=rs=0.01:bs=-0.02:rm=0.01:bm=-0.01,cas=0.35"
 }

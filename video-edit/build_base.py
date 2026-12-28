@@ -8,6 +8,7 @@ FPS = 30
 GRADE = ",eq=contrast=1.04:saturation=1.07:brightness=0.012:gamma=1.02,colorbalance=rs=0.015:bs=-0.015:rm=0.01:bm=-0.01"
 VF0 = ("tpad=stop_mode=clone:stop_duration=0.2,scale=1080:1920:flags=lanczos,fps=30,format=yuv420p,"
       )
+if plan.get('grade_vf'): GRADE = ',' + plan['grade_vf']
 VF = VF0.rstrip(',') + (GRADE if plan.get('grade', True) else '')
 if plan.get('vf_pre'): VF = plan['vf_pre'] + ',' + VF
 parts = []
